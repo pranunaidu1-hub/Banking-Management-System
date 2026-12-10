@@ -1,4 +1,4 @@
-USE banking_management_system;
+USE banking_management;
 
 INSERT INTO branches (branch_name, city, ifsc_code) VALUES
 ('MG Road Branch','Bengaluru','BANK0000001'),
