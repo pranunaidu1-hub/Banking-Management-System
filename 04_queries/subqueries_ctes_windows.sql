@@ -1,4 +1,4 @@
-USE banking_management_system;
+USE banking_management;
 
 -- 1. Accounts with balances above the average.
 SELECT account_number, balance
