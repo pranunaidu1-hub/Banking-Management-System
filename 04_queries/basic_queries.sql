@@ -1,4 +1,4 @@
-USE banking_management_system;
+USE banking_management;
 
 -- 1. Display all customers.
 SELECT * FROM customers;
