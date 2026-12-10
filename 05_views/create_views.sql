@@ -1,4 +1,4 @@
-USE banking_management_system;
+USE banking_management;
 
 CREATE OR REPLACE VIEW vw_customer_accounts AS
 SELECT c.customer_id,
