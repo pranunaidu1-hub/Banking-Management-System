@@ -1,4 +1,4 @@
-USE banking_management_system;
+USE banking_management;
 
 -- 1. Customers with their branch names.
 SELECT c.customer_id, CONCAT(c.first_name,' ',c.last_name) AS customer_name,
